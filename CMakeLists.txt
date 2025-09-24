@@ -23,7 +23,7 @@ INCLUDE_DIRECTORIES ("${PROJECT_BINARY_DIR}/include/"
                      "${PROJECT_BINARY_DIR}/include/contrib/ConfigFile")
 
 
-SET( CMAKE_CXX_FLAGS ${CMAKE_CXX_FLAGS} "-std=c++11")
+SET( CMAKE_CXX_FLAGS ${CMAKE_CXX_FLAGS} "-std=c++17")
 
 ADD_EXECUTABLE (Timestamps main.cpp)
 TARGET_LINK_LIBRARIES (Timestamps Simulator)

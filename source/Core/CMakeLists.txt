@@ -13,7 +13,7 @@ include(${CMAKE_CURRENT_SOURCE_DIR}/sensor/CMakeLists.cmake)
 include(${CMAKE_CURRENT_SOURCE_DIR}/simulator/CMakeLists.cmake)
 include(${CMAKE_CURRENT_SOURCE_DIR}/utilities/CMakeLists.cmake)
 
-SET( CMAKE_CXX_FLAGS ${CMAKE_CXX_FLAGS} "-std=c++11")
+SET( CMAKE_CXX_FLAGS ${CMAKE_CXX_FLAGS} "-std=c++17")
 
 ADD_LIBRARY (Simulator SHARED ${SRC_FILES})
 

@@ -27,8 +27,8 @@
 
 REQUIREMENTS
 CMake 3.2 or later
-gcc 4.8.2 or later  (need c++11 support)
-root 5.34.34 or later
+gcc 8 or later  (need c++17 support)
+root 6.26.00 or later
 Previous versions may work, but have not been tested.
 
 If the use of this simulator results in published work (paper, conference presentation, poster, etc.),
